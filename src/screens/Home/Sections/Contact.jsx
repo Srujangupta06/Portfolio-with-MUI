@@ -59,7 +59,7 @@ const Contact = () => {
                             height: { sm: '280px', md: '350px', lg: '450px' },
                             maxWidth: '100%'
                         }}
-
+                        loading='lazy'
                     />
                 </Box>
                 {/* RIGHT SECTION */}
