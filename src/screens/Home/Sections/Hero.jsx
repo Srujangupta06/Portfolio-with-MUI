@@ -42,7 +42,7 @@ const Hero = () => {
                                 WebkitBackgroundClip: "text",
                                 WebkitTextFillColor: "transparent",
                                 mb: 4,
-                                fontWeight: 700,
+                                fontWeight:400
                             }}
                         >
                             <Typewriter
@@ -80,7 +80,7 @@ const Hero = () => {
                         </PrimaryButton>
 
                         <PrimaryButton
-                            variant="outlined"
+                            variant="contained"
                             endIcon={<FileDownloadIcon />}
                             sx={{
                                 border: '1px solid #8975F2',
