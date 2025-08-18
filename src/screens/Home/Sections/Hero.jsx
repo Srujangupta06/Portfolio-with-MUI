@@ -13,9 +13,8 @@ const Hero = () => {
 
     // Get longest role to set minWidth dynamically
     const longestRole = USER_ROLE.reduce((a, b) => a.length > b.length ? a : b, "")
-
     return (
-        <SectionLayout>
+        <SectionLayout id='hero'>
             <Grid
                 container
                 alignItems="center"
@@ -23,7 +22,10 @@ const Hero = () => {
                 sx={{ minHeight: '91vh', py: { xs: 6, md: 8 }, px: { xs: 2, md: 6 } }}
             >
                 {/* LEFT SECTION */}
-                <Grid item xs={12} md={7}>
+                <Grid item xs={12} md={7} 
+                sx={{
+                    alignItems:{xs:'center',md:'flex-start'}
+                }}>
                     <Typography
                         variant="h5"
                         sx={{ fontSize: { xs: '22px', md: '28px' }, mb: 2 }}
@@ -59,9 +61,11 @@ const Hero = () => {
 
                     {/* BUTTONS */}
                     <Stack
-                        direction={isMobile ? 'column' : 'row'}
+                        direction={ 'row'}
                         spacing={isMobile ? 2 : 4}
-                        sx={{ width: isMobile ? "100%" : "auto" }}
+                        sx={{ width: isMobile ? "100%" : "auto",
+                            alignItems:{xs:'center',md:'flex-start'}
+                         }}
                     >
                         <PrimaryButton
                             variant="outlined"
@@ -75,6 +79,7 @@ const Hero = () => {
                                 width: isMobile ? "100%" : "auto"
                             }}
                             endIcon={<EastIcon />}
+                            
                         >
                             Explore
                         </PrimaryButton>
